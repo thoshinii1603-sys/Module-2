@@ -28,8 +28,23 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 
 ## 🧪 Program
 Add Code Here
+```
+n = int(input())
 
+for i in range(n):
+    for j in range(n - i - 1):
+        print(" ", end="")
+
+    for j in range(i + 1):
+        num = 1
+        for k in range(j):
+            num = num * (i - k) // (k + 1)
+        print(num, end=" ")
+
+    print()
+```
 ## Sample Output
+<img width="1559" height="605" alt="{A65EECD9-5C05-478A-98A8-912325465D05}" src="https://github.com/user-attachments/assets/2dc71d05-107a-4adb-9679-b4166223fab3" />
 
 ## Result
-
+Thus, the Python program to generate Pascal's Triangle using looping statements was executed successfully.
