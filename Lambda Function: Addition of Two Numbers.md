@@ -10,7 +10,16 @@ To write a Python program that defines a **lambda function** which takes two arg
 
 ## 🧾 Program
 Add code here
+```
+a = int(input())
+b = int(input())
 
+f = lambda a, b: a + b
+
+print(f(a, b))
+```
 ## Output
+<img width="101" height="161" alt="{80680E31-A0EF-41BE-A33C-0D1D1B7B016B}" src="https://github.com/user-attachments/assets/79b87d1d-9403-4cb2-8ef1-185b6c0949c8" />
 
 ## Result
+Thus, the Python program to add two numbers using a lambda function was executed successfully.
